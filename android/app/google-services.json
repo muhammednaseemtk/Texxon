@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "93601013555",
+    "project_id": "taxxon-cca0a",
+    "storage_bucket": "taxxon-cca0a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:93601013555:android:b31d89146a0d0689cee846",
+        "android_client_info": {
+          "package_name": "com.example.taxxon"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDsaGtJVkFP9O0DKJKNSDzD59mnInmVmt0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
